@@ -24,6 +24,17 @@
 - [Cloud Firestore](https://firebase.google.com/products/firestore/?hl=ja)
 
 ## テーブル
+|characters||
+|---|---|
+|id|AUTOINCREMENT PK|
+|user_id|
+|category_id|
+|character_id|
+|weapon_id|
+|wyrmprint1_id|
+|wyrmprint2_id|
+|dragon_id|
+|note|
 
 ## 画面
 
@@ -36,6 +47,7 @@
 \[カテゴリーを追加＋\]
 
 ## 操作
+ログインユーザーのときだけ表示する。
 - `＋` タップで追加
   - キャラクター、装備
   - ダイアログ？
